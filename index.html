@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AHS 1984</title>
+    <meta name="description" content="Página multimedia sobre American Horror Story: 1984 con tráiler subtitulado, reproductor de la banda sonora y galería de imágenes con zoom." />
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="./multimedia/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./multimedia/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./multimedia/favicon/favicon-16x16.png">
+    <link rel="manifest" href="./multimedia/favicon/site.webmanifest">
+</head>
+
+<body>
+    <header>
+        <h1>American Horror Story: 1984</h1>
+    </header>
+
+    <main>
+        <!-- Vídeo -->
+        <h2>Trailer (Season 9)</h2>
+        <video controls preload="metadata" width="800" poster="./multimedia/img/ahs1984.jpg">
+            <source src="./multimedia/video/ahs1984.mp4" type="video/mp4" />
+            <!-- Subtítulos -->
+            <track src="./multimedia/subt/ahs-en.vtt" label="English" kind="captions" srclang="en" default />
+            <track src="./multimedia/subt/ahs-es.vtt" label="Español" kind="captions" srclang="es" />
+            Tu navegador no admite vídeo HTML5.
+        </video>
+
+        <!-- Lista de reproducción -->
+        <h2>Original Soundtrack</h2>
+        <audio id="audio-player" controls>
+            <source src="./multimedia/audio/Somebodys Watching Me.mp3" type="audio/mpeg" />
+            <source src="./multimedia/audio/Photograph.mp3" type="audio/mpeg" />
+            <source src="./multimedia/audio/Save a Prayer.mp3" type="audio/mpeg" />
+            <source src="./multimedia/audio/I Want to Know What Love Is.mp3" type="audio/mpeg" />
+            <source src="./multimedia/audio/Eye of the Tiger.mp3" type="audio/mpeg" />
+            Tu navegador no admite audio HTML5.
+        </audio>
+        <!-- Controles de audio (mostrar nombre de pista de audio) -->
+        <div class="audio-controls">
+            <span id="track-name" class="track-name">Track 1</span>
+        </div>
+        <!-- Botones de control de audio (anterior, siguiente) -->
+        <div class="audio-controls">
+            <button id="prev-track" aria-label="Previous track">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M19 20L9 12L19 4V20Z M5 4V20" stroke="white" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </button>
+            <button id="next-track" aria-label="Next track">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M5 4L15 12L5 20V4Z M19 4V20" stroke="white" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Galeria de imagenes -->
+        <h2>Image gallery</h2>
+        <section class="galeria">
+            <img src="./multimedia/img/img1.jpg" loading="lazy" alt="Escena atropello" />
+            <img src="./multimedia/img/img2.jpg" loading="lazy" alt="Escena teléfono" />
+            <img src="./multimedia/img/img3.jpg" loading="lazy" alt="Escena Mr. Jingles" />
+            <img src="./multimedia/img/img4.jpg" loading="lazy" alt="Escena caída" />
+            <img src="./multimedia/img/img5.jpg" loading="lazy" alt="Escena horno" />
+            <img src="./multimedia/img/img6.jpg" loading="lazy" alt="Escena Margaret" />
+            <img src="./multimedia/img/img7.jpg" loading="lazy" alt="Escena cabaña" />
+            <img src="./multimedia/img/img8.jpg" loading="lazy" alt="Escena nevera" />
+            <img src="./multimedia/img/img9.jpg" loading="lazy" alt="Escena campamento" />
+        </section>
+
+        <!-- Zoom -->
+        <div class="zoom-controls">
+            <button id="zoom-in-modal" aria-label="+ zoom">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 4V20M4 12H20" stroke="white" stroke-width="2" stroke-linecap="round" />
+                </svg>
+            </button>
+            <button id="zoom-out-modal" aria-label="- zoom">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 12H20" stroke="white" stroke-width="2" stroke-linecap="round" />
+                </svg>
+            </button>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 - AHS: 1984 S9 by Sergio Reyes</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
